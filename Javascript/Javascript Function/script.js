@@ -23,3 +23,61 @@ func1(90)
 func1(89)
 func1(12)
 
+const variablename = function(){
+
+}
+
+function outer(params) {
+  console.log("I am outer function")
+  function inner(params) {
+    console.log("I am inner function")
+  }
+  inner()
+}
+outer()
+
+//  normal function carry its own this
+// {
+
+const user ={
+  name:"Utkarsh",
+greet : function(){
+  console.log(this.name)
+}
+}
+user.greet()
+
+const student = {
+    name: "Rahul",
+
+    show: function() {
+        console.log(this.name);
+    }
+}
+student.show();
+
+// }
+// arrow function does not own this
+
+const student1 = {
+    name: "Rahul",
+
+    show: () => {
+        console.log(this.name);
+    }
+};
+
+student1.show();
+
+
+// function example
+
+
+function Calculatebill(amount,taxrate){
+  function addtax(value){
+    return value + (value*taxrate)
+  }
+  return addtax(amount)
+}
+console.log(Calculatebill(100,0.05))
+
