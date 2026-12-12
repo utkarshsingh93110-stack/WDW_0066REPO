@@ -1,0 +1,114 @@
+.id-card{
+    border: 2px solid black;
+    width: 550px;
+    background-color: rgba(168, 162, 139, 0.147);
+}
+.nav-bar{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+    background-color: #9c312b;
+}
+.nav-bar h1 {
+    margin: 0px;
+}
+.sec pre{
+    margin: 0px;
+}
+.body{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+.body p{
+    margin: 0px;
+}
+.session{
+    color: #9c312b;
+    position: relative;
+    font-weight: bold;
+    left: 22px;
+}
+.info{
+    display: flex;
+    align-items: center;
+}
+.info1 ul li{
+    list-style: none;
+    padding: 4px;
+}
+.info1 p{
+    font-weight: bold;
+    position: relative;
+    left: 22px;
+    margin-bottom: 5px;
+}
+.info1 h6{
+    margin: 0px;
+    font-weight: lighter;
+    position: relative;
+    left: 22px;
+}
+.id-card2{
+    border: 2px solid black;
+    border-radius: 5px;
+    margin: 10px;
+    padding: 10px;
+    width: 250px;
+}
+.nav-bar2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.navbar-2, h1,p{
+    margin: 0px;
+}
+.info00{
+    font-weight: bolder;
+    font-size: small;
+}
+.img-bottom p{
+    font-size: smaller;
+}
+.profile-pic{
+display: flex;
+justify-content: center;
+align-items: center;flex-direction: column;
+}
+.profile-pic img{
+    border: 2px solid black;
+}
+.profile-pic h5,h6{
+    margin: 0px;
+}
+.hr{
+    width: 180px;
+    height: 3px;
+    background-color: black;
+    border: none;
+}
+table{
+    display: flex;
+    margin: auto;
+    justify-content: center;
+    align-items: center;
+    border-collapse: collapse;
+}
+
+table th,td{
+    text-align: left;
+    font-weight: bold;
+}
+.barcode{
+    display: flex;
+    justify-content: center;
+}
+.end{
+    text-align: right;
+}
