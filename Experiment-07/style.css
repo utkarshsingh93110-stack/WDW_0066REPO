@@ -1,0 +1,55 @@
+header {
+    display: block;
+    background-color: lightgray;
+    padding: 10px;
+    text-align: center;
+}
+
+header span {
+    display: inline;
+    color: red;
+
+}
+
+.inline-block-menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    background-color: lightblue;
+}
+
+.inline-block-menu li {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.inline-block-menu a {
+    display: block;
+    text-decoration: none;
+    padding: 10px;
+    color: black;
+}
+
+.float-menu ul {
+    list-style: none;
+    margin: 0;
+    display: flow-root;
+    background-color: lightgreen;
+    padding: 0;
+}
+
+.float-menu li {
+    float: left;
+    margin-right: 10px;
+}
+
+.float-menu a {
+    display: block;
+    text-decoration: none;
+    padding: 10px;
+    color: black;
+}
+
+.clear {
+    clear: both;
+}
