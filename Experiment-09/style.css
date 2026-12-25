@@ -1,0 +1,44 @@
+.box{
+    width: 200px;
+    border: 2px outset;
+    border-radius: 10px;
+    display: grid;
+    align-self: center;
+    justify-self: center;
+}
+.logo{
+    align-self: center;
+    justify-self: center;
+}
+.box p ,b{
+    margin: 0px;
+    text-align: center;
+}
+.container{
+    display: grid;
+    grid-template-columns: 100px 100px 100px 100px;
+    gap: 150px;
+    align-items: center;
+    justify-content: center;
+}
+@media screen and (max-width:1024px){
+    .container{
+        display: grid;
+        grid-template-columns: repeat(2,100px) ;
+        grid-template-rows: 200px 100px;
+        row-gap: 40px;
+        align-items: center;
+        justify-content: center;
+}
+}
+@media screen and (max-width:600px){
+    .container{
+        margin: 25px;
+        display: grid;
+        grid-template-columns: 100px;
+        grid-template-rows: 160px 160px 160px 160px;
+        row-gap:30px;
+        align-items: center;
+        justify-content: center;
+}
+}
